@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "bloodbank-42b1c",
+  "private_key_id": "2ffb9cbd1e01bcec2f3ebcb0c25a56f5f87a9b77",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQDZTfsBIIOhdRhY\nM/qxoowHPtslyWrTEaCiCY/HlDxTVLRRSr2goS4tHLCJ/NFs0mRDXEW102AaaHHn\nCqesDCNOTyWL2B8yKwtA+VfuKn2InDcp/Af/a4GXCmwq09YazVjLsxua7UN7ZGhr\nLJ6+s4YoJnZduzC8Yx9N3E5Lfd73HWinSjnctg7yn9IgfkiAeuPMDdyJCT8Z1yrD\nPmZG2ZmkH1POmhWsZ+kGt8rO3GR4CPnWsOgR1qEKB1rze3z1NHqI4jXbQQW+kX5q\nVAeGpnMxWxyJ+ALWnkP2IxQzj8uGpUrQwb9x90u+N4XrmMeD408hyRaC+tx0yLRu\nDCOHg7ZfAgMBAAECggEAIR/X8TYJmqUEzv0ta8KBYeFc+oeXdxEq0Uhv2FZqU7GH\nwxSHj2LCbTIAXyhgrBvuGK6KGctczOm64yMmp/05rIg4Cvco2jbhgkf/9VgYxqg5\naHb4qSC0Ilf+YRDlhDRlIrfsr1MXhEmr+RpWIG+xNZGXXXZZWX4qmW3JqYxIXpaf\nFPA7LsQCAL5cQaaWpWLJ7F3mhyqJg+nKgXQwyySuF8TtG6mSe79SBLfoLCKh1hK+\nvjOKS/QRVjU3//N1q71Qn7Y9Hyowe8Gc+9AF13fKHyUj2ZNnQ5ppA8yZW1iCmNbv\nIN9/apudidBsZ8skHwO88PiuTPXx+tS6u3tDHVBO4QKBgQD1UfgZpRLmJG+paUoe\nHRdNWillhVEpoF9MhTO5hoh0cNSwSrY7UPfnS3exgf66K12jv8kqKdwPKyi6jB51\nZRJQgyXM6U1vn3+4G8EQ5Fy10lbQHC+mle3Lmy8mFlqCD7hNlS7XaiVu3/ENtzmS\nb2FdS7Q1svETFxK0r1LjzTjU1wKBgQDiw8jsU1VxW6HcJV9PwEVQ3gl/ItpAQfsc\nomzQiqufk6tGryDw0poJ7j9OpteraLBWhseLE/Fp/XPQSzBmPp5jS4SgkWlsC6SK\nDNgcNtLY654uOTfPcJD8bKT5PK4JUIzx9l5dzZ+HwSpg1BUZqB1kDp8R+MbUDsQN\nk9OTqZlxuQKBgFQ67rqvaQvIGubKFf688lFG0cvfuHxYaiA15AqhXJzOWNim7mbz\naArsaI50GegGF8KviPyHHt2+bd+PWK3qJB2syf/PYx0eYJXwQZvxLLvpGpGd++Zw\nuBMel1O2fSEHELrirBCei3fEQFn7PTNANuf3pEqDxC5Pz8ZmJEm/HvJFAoGAEkJL\ngmPvZFJJhS1pMEW+DxXh09/djQEDFDor4trXmODOEMH3OAztJFGPvWiHwyCJ2l29\n4X/4l102HxZ+zizKmhoxkrBCudVyKT+BgzwS3C6UrQokaUqaEgk5e2wcY1meD7mT\nvZ/Z8ZdnLybEkC1OOIlI26yZbefGd4VoquIkHdkCgYEAkiHZAkPd67xQSov7ytib\n45uvypuDBlJ1hznxb5iIlKlloOdIaisURQqYzN1df+zKm0REEF9X0lpSjB9iyDMP\nOCYcfZJAUr3pn465vY7RCARSnrOghXtQEPtCrRM8KmawDmvQeRlt/VglVkgV64Nq\nalem/OBWWWZJBWCMVZXFtSw=\n-----END PRIVATE KEY-----\n",
+  "client_email": "firebase-adminsdk-fbsvc@bloodbank-42b1c.iam.gserviceaccount.com",
+  "client_id": "107704859783211451534",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/firebase-adminsdk-fbsvc%40bloodbank-42b1c.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}

@@ -1,0 +1,96 @@
+        <!-- templates/login.html -->
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login</title>
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+    <style>
+        body {
+            background-image: url('https://t4.ftcdn.net/jpg/06/33/01/83/360_F_633018302_KSU5vQKfSGqoJMj468pYHGoNJ97uvx9I.jpg');
+            background-size: cover;
+            background-position: center;
+            margin: 0;
+            padding: 0;
+        }
+        .left-container, .right-container {
+            height: 100vh;
+            padding: 20px;
+        }
+        .left-container {
+            background-color: #dc3545;
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .right-container {
+            background-color: #343a40;
+            color: white;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+        }
+        .blood-image {
+            max-width: 100%;
+            height: 100%;
+            border-radius: 10px;
+            margin-top: 20px;
+        }
+        .form-container {
+            width: 100%;
+            max-width: 350px;
+            background-color: rgba(255, 255, 255, 0.1);
+            padding: 20px;
+            border-radius: 10px;
+        }
+        form input {
+            width: 100%;
+            padding: 8px;
+            margin: 10px 0;
+        }
+        form button {
+            margin-top: 10px;
+        }
+        label {
+            font-size: 1rem;
+            font-weight: 500;
+            color: #fff;
+        }
+    </style>
+     <link rel="icon" href="{{ url_for('static', filename='icon.jpg') }}" type="image/jpg">
+
+</head>
+
+<body>
+    <div class="container-fluid">
+        <div class="row no-gutters">
+            <!-- Left Image -->
+            <div class="col-md-8 left-container">
+                <img class="blood-image" src="https://img.freepik.com/free-vector/hand-drawn-world-blood-donor-day-instagram-stories_23-2149416938.jpg?semt=ais_hybrid&w=740" alt="Blood Donation">
+            </div>
+
+            <!-- Right Login Section -->
+            <div class="col-md-4 right-container">
+                <div class="form-container text-center">
+                    <h1 style="color: beige;">Login</h1>
+                    <form action="/checkuser" method="POST">
+                        <label for="username">Username:</label>
+                        <input type="text" name="username" placeholder="username" required class="mb-2"><br>
+                        <label for="password">Password:</label>
+                        <input type="password" name="password" placeholder="password" required class="mb-2"><br>
+                        <button class="btn btn-light btn-block" type="submit">Login</button>
+                       
+                        <p style="color: red;"></p>
+                        
+                       
+
+                    </form>
+                    <a href="/register" class="btn btn-outline-light btn-sm mt-3">New user? Register</a>
+                    
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
